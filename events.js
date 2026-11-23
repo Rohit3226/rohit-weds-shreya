@@ -92,7 +92,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 202,
-            "guest": "Parlour & Anchor",
+            "guest": "Dileep Sharma pandit",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
