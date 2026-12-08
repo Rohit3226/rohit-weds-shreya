@@ -470,7 +470,7 @@ const weddingEvents = [
     details: [
       "<strong>Event theme:</strong> Light blue, Pastel pink, Lemon yellow, Lavender",
       "<strong>Dress code:</strong> PASTEL PINK - Soft, elegant, and dreamy! Let's paint the Haldi celebrations in beautiful shades of pastel pink! 🩷",
-      "<strong>Event/ Program details:</strong> To be announced"
+      "<strong>Event/ Program details:</strong> A vibrant poolside celebration filled with sunshine, laughter, exciting games, playful moments and endless fun as we kick-start the wedding festivities!"
     ],
   },
   {
@@ -499,7 +499,7 @@ const weddingEvents = [
     details: [
       "<strong>Event theme:</strong> Multicolour",
       "<strong>Dress code:</strong> OLIVE GREEN - Let's bring some earthy elegance and festive vibes with gorgeous olive green outfits! 💚",
-      "<strong>Event/ Program details:</strong> To be announced"
+      "<strong>Event/ Program details:</strong> As the mehendi adorns our hands, let's come together as one big family, share some laughter, enjoy fun-filled activities and create beautiful memories!"
     ],
   },
   {
@@ -515,7 +515,7 @@ const weddingEvents = [
       "<strong>Dinner will be served during the Sangeet function</strong>",
       "<strong>Event theme:</strong> Dark coloured",
       "<strong>Dress code:</strong> DARK COLOURS & SHIMMER - Time to shine on the dance floor! 💃🪩 Think rich, dark colours, glitter, sequins, shimmer, and all things glamorous! 🌟",
-      "<strong>Event/ Performance details:</strong> To be announced"
+      "<strong>Event/ Performance details:</strong> An evening filled with spectacular dance performances, group and solo acts, melodious singing, exciting games and endless celebrations, bringing both families together through music, laughter and love!"
     ],
   },
   {
@@ -543,8 +543,8 @@ const weddingEvents = [
     summary: "A meaningful ceremony bringing both families together",
     details: [
       "<strong>Event theme:</strong> Regular theme",
-      "<strong>Dress code:</strong> OFFICE DRESS",
-      "<strong>Event/ Program details:</strong> To be announced"
+      "<strong>Dress code:</strong> FORMAL DRESS",
+      "<strong>Event/ Program details:</strong> A beautiful celebration of traditions, blessings and togetherness, as two families come closer, exchange Lagna Patrikas as a token of invitation to each other's wedding, and celebrate the beginning of a lifelong bond."
     ],
   },
   {
@@ -573,7 +573,7 @@ const weddingEvents = [
     details: [
       "<strong>Event theme:</strong> Bright coloured",
       "<strong>Dress code:</strong> NORTH INDIAN TRADITIONAL - Let's bring out the royal desi vibes with stunning lehengas, sherwanis, sarees, anarkalis, and other traditional North Indian outfits! ❤️",
-      "<strong>Event/ Program details:</strong> To be announced"
+      "<strong>Event/ Program details:</strong> A grand arrival filled with music, dance, dazzling celebrations and vibrant festivities, as the groom makes his royal entrance accompanied by a spectacular Baraat procession!"
     ],
   },
   {
@@ -589,7 +589,7 @@ const weddingEvents = [
       "<strong>Dinner will be served during the reception function</strong>",
       "<strong>Event theme:</strong> Bright coloured",
       "<strong>Dress code:</strong> NORTH INDIAN TRADITIONAL - Let's bring out the royal desi vibes with stunning lehengas, sherwanis, sarees, anarkalis, and other traditional North Indian outfits! ❤️",
-      "<strong>Event/ Program details:</strong> To be announced"
+      "<strong>Event/ Program details:</strong> An elegant evening of love and celebrations, as the bride and groom are warmly welcomed by family and friends, followed by a grand Varmala ceremony marking the beautiful beginning of their journey together!"
     ],
   },
   {
@@ -604,7 +604,7 @@ const weddingEvents = [
     details: [
       "<strong>Event theme:</strong> Traditional theme",
       "<strong>Dress code:</strong> Traditional South Indian",
-      "<strong>Event/ Program details:</strong> To be announced",
+      "<strong>Event/ Program details:</strong> A beautiful South Indian wedding tradition filled with humour and heartfelt moments, as the groom sets out on his Kashi pilgrimage, only to be persuaded by the bride's brother to choose marriage over the journey, who then takes up the pilgrimage on his behalf!",
       "<strong>Please arrive a few minutes early for the rituals</strong>"
     ],
   },
@@ -620,7 +620,7 @@ const weddingEvents = [
     details: [
       "<strong>Muhurtam:</strong> 7:55 AM IST",
       "<strong>Dress code:</strong> SOUTH INDIAN TRADITIONAL - Let's embrace the beauty of South Indian traditions with elegant silk sarees, traditional dhotis, veshtis, and other classic South Indian attire! 🧡",
-      "<strong>Event/ Program details:</strong> To be announced",
+      "<strong>Event/ Program details:</strong> A sacred and auspicious moment as the bride and groom exchange Jeelakarra Bellam, symbolising their promise to stand by each other through every bitter and sweet moment of life, embracing every journey together with unwavering love and support.",
       "<strong>Please be seated before the ceremony begins</strong>"
     ],
   },
@@ -650,7 +650,7 @@ const weddingEvents = [
     details: [
       "<strong>Event theme:</strong> Traditional theme",
       "<strong>Dress code:</strong> South Indian Traditional",
-      "<strong>Event/ Program details:</strong> To be announced"
+      "<strong>Event/ Program details:</strong> A sacred ritual performed in the presence of Agni, the divine fire, as the couple seals their wedding vows, seeking blessings for a harmonious, prosperous and blissful married life filled with love, happiness and togetherness."
     ],
   },
   {
