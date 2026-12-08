@@ -101,7 +101,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 203,
-            "guest": "Sricharan & family",
+            "guest": "",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -110,7 +110,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 204,
-            "guest": "Kapil & family",
+            "guest": "",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -146,7 +146,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 208,
-            "guest": "Raja & family",
+            "guest": "",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -218,7 +218,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 216,
-            "guest": "Sanjay Kushwaha, Amit Hedge",
+            "guest": "Amit Hedge, Nakul Agrawal",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -227,7 +227,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 217,
-            "guest": "Nakul, Harsh, Ritik",
+            "guest": "",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -236,7 +236,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 218,
-            "guest": "Vaidehi, Shanmukha, Ridhima",
+            "guest": "Vaidehi, Ridhima",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -272,7 +272,7 @@ const weddingEvents = [
       {
             "floor": "3rd Floor",
             "roomNo": 302,
-            "guest": "Ananth & Madhu Kosigi",
+            "guest": "Ananth",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
