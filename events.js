@@ -83,7 +83,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 201,
-            "guest": "Pavan & family",
+            "guest": "",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -120,19 +120,19 @@ const weddingEvents = [
             "floor": "2nd Floor",
             "roomNo": 205,
             "guest": "Yasaswi & Monitha",
-            "checkInDate": "27 Dec 2026",
-            "checkInTime": "21:00",
+            "checkInDate": "28 Dec 2026",
+            "checkInTime": "16:00",
             "checkOutDate": "30 Dec 2026",
-            "checkOutTime": "16:00"
+            "checkOutTime": "15:00"
       },
       {
             "floor": "2nd Floor",
             "roomNo": 206,
             "guest": "Sailu & Sudhakar",
-            "checkInDate": "27 Dec 2026",
-            "checkInTime": "21:00",
+            "checkInDate": "28 Dec 2026",
+            "checkInTime": "07:00",
             "checkOutDate": "30 Dec 2026",
-            "checkOutTime": "16:00"
+            "checkOutTime": "13:00"
       },
       {
             "floor": "2nd Floor",
@@ -141,7 +141,7 @@ const weddingEvents = [
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
-            "checkOutTime": "16:00"
+            "checkOutTime": "15:00"
       },
       {
             "floor": "2nd Floor",
@@ -256,45 +256,45 @@ const weddingEvents = [
             "roomNo": 220,
             "guest": "Nishanth, Krishnarjun, Pavan P, Praveen",
             "checkInDate": "27 Dec 2026",
-            "checkInTime": "21:00",
+            "checkInTime": "16:00",
             "checkOutDate": "30 Dec 2026",
-            "checkOutTime": "16:00"
+            "checkOutTime": "15:00"
       },
       {
             "floor": "3rd Floor",
             "roomNo": 301,
             "guest": "Sudhindranath Neela",
             "checkInDate": "27 Dec 2026",
-            "checkInTime": "21:00",
+            "checkInTime": "16:00",
             "checkOutDate": "30 Dec 2026",
-            "checkOutTime": "16:00"
+            "checkOutTime": "15:00"
       },
       {
             "floor": "3rd Floor",
             "roomNo": 302,
             "guest": "Ananth",
-            "checkInDate": "27 Dec 2026",
+            "checkInDate": "28 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
-            "checkOutTime": "16:00"
+            "checkOutTime": "15:00"
       },
       {
             "floor": "3rd Floor",
             "roomNo": 303,
             "guest": "Achars - Venkata Subba Rao & Venkateshachar",
-            "checkInDate": "27 Dec 2026",
-            "checkInTime": "21:00",
+            "checkInDate": "29 Dec 2026",
+            "checkInTime": "08:30",
             "checkOutDate": "30 Dec 2026",
-            "checkOutTime": "16:00"
+            "checkOutTime": "15:00"
       },
       {
             "floor": "3rd Floor",
             "roomNo": 304,
             "guest": "Srivatsa & Sasikala",
-            "checkInDate": "27 Dec 2026",
-            "checkInTime": "21:00",
+            "checkInDate": "28 Dec 2026",
+            "checkInTime": "16:00",
             "checkOutDate": "30 Dec 2026",
-            "checkOutTime": "16:00"
+            "checkOutTime": "15:00"
       },
       {
             "floor": "3rd Floor",
@@ -328,9 +328,9 @@ const weddingEvents = [
             "roomNo": 308,
             "guest": "Ammamma & caretaker",
             "checkInDate": "27 Dec 2026",
-            "checkInTime": "21:00",
+            "checkInTime": "16:00",
             "checkOutDate": "30 Dec 2026",
-            "checkOutTime": "16:00"
+            "checkOutTime": "15:00"
       },
       {
             "floor": "3rd Floor",
@@ -363,8 +363,8 @@ const weddingEvents = [
             "floor": "3rd Floor",
             "roomNo": 312,
             "guest": "Photographers crew",
-            "checkInDate": "27 Dec 2026",
-            "checkInTime": "21:00",
+            "checkInDate": "28 Dec 2026",
+            "checkInTime": "07:00",
             "checkOutDate": "30 Dec 2026",
             "checkOutTime": "16:00"
       },
@@ -372,10 +372,10 @@ const weddingEvents = [
             "floor": "3rd Floor",
             "roomNo": 313,
             "guest": "Anand Kakka & Saroj Kakki",
-            "checkInDate": "27 Dec 2026",
-            "checkInTime": "21:00",
+            "checkInDate": "28 Dec 2026",
+            "checkInTime": "16:00",
             "checkOutDate": "30 Dec 2026",
-            "checkOutTime": "16:00"
+            "checkOutTime": "15:00"
       },
       {
             "floor": "3rd Floor",
@@ -400,14 +400,14 @@ const weddingEvents = [
             "roomNo": 316,
             "guest": "Jayasree & MIL",
             "checkInDate": "27 Dec 2026",
-            "checkInTime": "21:00",
+            "checkInTime": "16:00",
             "checkOutDate": "30 Dec 2026",
-            "checkOutTime": "16:00"
+            "checkOutTime": "15:00"
       },
       {
             "floor": "3rd Floor",
             "roomNo": 317,
-            "guest": "Sudhir & Jayasri",
+            "guest": "Jayasri",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -426,8 +426,8 @@ const weddingEvents = [
             "floor": "3rd Floor",
             "roomNo": 319,
             "guest": "Lakshmi, Ananth & Keerthi",
-            "checkInDate": "27 Dec 2026",
-            "checkInTime": "21:00",
+            "checkInDate": "28 Dec 2026",
+            "checkInTime": "16:00",
             "checkOutDate": "30 Dec 2026",
             "checkOutTime": "16:00"
       },
@@ -435,8 +435,8 @@ const weddingEvents = [
             "floor": "3rd Floor",
             "roomNo": 320,
             "guest": "Sunder Koppale & Madhu",
-            "checkInDate": "27 Dec 2026",
-            "checkInTime": "21:00",
+            "checkInDate": "28 Dec 2026",
+            "checkInTime": "08:00",
             "checkOutDate": "30 Dec 2026",
             "checkOutTime": "16:00"
       }
