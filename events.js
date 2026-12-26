@@ -146,7 +146,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 208,
-            "guest": "",
+            "guest": "Ravi & Wife",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -155,7 +155,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 209,
-            "guest": "",
+            "guest": "Ashish & Wife",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -227,7 +227,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 217,
-            "guest": "",
+            "guest": "Sonu bhaiya & wife",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -245,7 +245,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 219,
-            "guest": "",
+            "guest": "Monu bhaiya & wife",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -380,7 +380,7 @@ const weddingEvents = [
       {
             "floor": "3rd Floor",
             "roomNo": 314,
-            "guest": "Renuka & Venkat",
+            "guest": "",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -407,7 +407,7 @@ const weddingEvents = [
       {
             "floor": "3rd Floor",
             "roomNo": 317,
-            "guest": "Jayasri",
+            "guest": "Renuka & Jayasri",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
