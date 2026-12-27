@@ -110,7 +110,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 204,
-            "guest": "",
+            "guest": "Sailu & Sudhakar",
             "checkInDate": "27 Dec 2026",
             "checkInTime": "21:00",
             "checkOutDate": "30 Dec 2026",
@@ -128,7 +128,7 @@ const weddingEvents = [
       {
             "floor": "2nd Floor",
             "roomNo": 206,
-            "guest": "Sailu & Sudhakar",
+            "guest": "Srivatsa & Sasikala",
             "checkInDate": "28 Dec 2026",
             "checkInTime": "07:00",
             "checkOutDate": "30 Dec 2026",
@@ -290,7 +290,7 @@ const weddingEvents = [
       {
             "floor": "3rd Floor",
             "roomNo": 304,
-            "guest": "Srivatsa & Sasikala",
+            "guest": "",
             "checkInDate": "28 Dec 2026",
             "checkInTime": "16:00",
             "checkOutDate": "30 Dec 2026",
